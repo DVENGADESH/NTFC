@@ -1,3 +1,7 @@
+import { useState } from 'react';
+import { useTheme } from '../../context/ThemeContext';
+import { Users, Phone, Check, X } from 'lucide-react';
+import { motion } from 'framer-motion';
 import { useHaptics } from '../../hooks/useHaptics';
 
 export const SHGVoting = ({ onConsensus }: { onConsensus: (approved: boolean) => void }) => {
